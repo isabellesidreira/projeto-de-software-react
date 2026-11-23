@@ -5,6 +5,8 @@ import Home from "./pages/home";
 import { sobreOcurso } from "./pages/sobreOCurso";
 import Modulos from "./pages/modolos";
 import Docentes from "./pages/docentes";
+import { Contato } from "./pages/contato";
+import TurmasAnteriores from "./pages/turmas";
 
 
 const rotas = createBrowserRouter(
@@ -29,6 +31,14 @@ const rotas = createBrowserRouter(
 path: "docentes",
 Component: Docentes                
 },
+{
+path: "contato",
+Component: Contato
+},
+{
+    path: "turmasAnteriores",
+    Component: TurmasAnteriores
+}
             ]
        }
     ]
