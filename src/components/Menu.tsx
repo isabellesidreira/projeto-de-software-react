@@ -11,9 +11,9 @@ function Menu() {
                         <Link to="/sobreOCurso" className="botao-menu">Sobre o Curso</Link>
             <Link to="/docentes" className="botao-menu">Corpo Docente</Link>
             <Link to="/modulos" className="botao-menu">Módulos e Disciplinas</Link>
-            <Link to="/turmasAnteriores" className="botao-menu">Turmas </Link>
-            <Link to="/Relatos" className="botao-menu">Relatos dos antigos alunos            </Link>
-                        <Link to="/contato" className="botao-menu">Contato</Link>
+            <Link to="/turmasAnteriores" className="botao-menu">Turmas anteriores</Link>
+            <Link to="/Relatos" className="botao-menu">  Relatos dos Alunos Anteriores           </Link>
+            <Link to="/contato" className="botao-menu">Contato</Link>
             <Link to="/login" className="botao-menu">Login</Link>
             <Link to="/login" className="botao-menu" onClick={realizarLogout}>Sair</Link>
         </nav>

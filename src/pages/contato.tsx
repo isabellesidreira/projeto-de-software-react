@@ -1,5 +1,6 @@
+import React from "react";
 
-export function Contato() {
+function Contato() {
   return (
     <>
       <header>
@@ -28,3 +29,4 @@ export function Contato() {
   );
 }
 
+export default Contato;

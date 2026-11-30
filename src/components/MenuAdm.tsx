@@ -14,6 +14,12 @@ Cadastro de Administrador .
     <Link to="/telaListaAdm" className="botao-menu">
 Lista de Administradores
     </Link>
+    <Link to="/telaCadastroNoticias" className="botao-menu">
+    Cadastro de Notícias
+    </Link>
+    <Link to="/telaListaNoticias" className="botao-menu">
+Lista de Notícias
+    </Link>
 </p>
 </nav></>
 );
